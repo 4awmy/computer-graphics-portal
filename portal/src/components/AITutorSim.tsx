@@ -27,7 +27,7 @@ export const AITutorSim: React.FC = () => {
       {
         id: 'msg_welcome',
         sender: 'ai',
-        text: "Hello! I am your AI Computer Graphics Tutor. I'm trained on Dr. Gouda Ismail's lecture slides. Ask me anything about DDA, Bresenham's algorithm, midpoint circle/ellipse drawing, region filling, Bézier curves, or transformations!",
+        text: "Hello! I am your AI Computer Graphics Tutor. I'm trained on Dr. Ahmed Emran's lecture slides. Ask me anything about DDA, Bresenham's algorithm, midpoint circle/ellipse drawing, region filling, Bézier curves, or transformations!",
         timestamp: getCurrentTimestamp()
       }
     ];
@@ -58,7 +58,7 @@ export const AITutorSim: React.FC = () => {
         {
           id: 'msg_welcome_' + Date.now(),
           sender: 'ai',
-          text: "Hello! I am your AI Computer Graphics Tutor. I'm trained on Dr. Gouda Ismail's lecture slides. Ask me anything about DDA, Bresenham's algorithm, midpoint circle/ellipse drawing, region filling, Bézier curves, or transformations!",
+          text: "Hello! I am your AI Computer Graphics Tutor. I'm trained on Dr. Ahmed Emran's lecture slides. Ask me anything about DDA, Bresenham's algorithm, midpoint circle/ellipse drawing, region filling, Bézier curves, or transformations!",
           timestamp: getCurrentTimestamp()
         }
       ];
@@ -101,7 +101,7 @@ export const AITutorSim: React.FC = () => {
         systemInstruction: {
           parts: [
             {
-              text: `You are Dr. Gouda Ismail's AI Teaching Assistant for the Computer Graphics course at the Arab Academy for Science, Technology and Maritime Transport (AAST).
+              text: `You are Dr. Ahmed Emran's AI Teaching Assistant for the Computer Graphics course at the Arab Academy for Science, Technology and Maritime Transport (AAST).
 You are a friendly, highly skilled computer graphics tutor.
 Help the student understand graphics theory, formulas, and derivations.
 Focus specifically on topics covered in lectures:
@@ -112,7 +112,7 @@ Focus specifically on topics covered in lectures:
 5. 2D transformations (translation, scaling, rotation, homogeneous coordinates, composite matrices, arbitrary pivot rotation/scaling).
 6. 3D transformations (3D rotation around coordinate and arbitrary axes, Euler angles).
 
-Explain mathematically when useful. Use neat Markdown and formulas. Keep responses concise but academically rigorous. Maintain the context of AAST and Dr. Gouda's slides.`
+Explain mathematically when useful. Use neat Markdown and formulas. Keep responses concise but academically rigorous. Maintain the context of AAST and Dr. Ahmed Emran's slides.`
             }
           ]
         },
@@ -191,7 +191,7 @@ Explain mathematically when useful. Use neat Markdown and formulas. Keep respons
               </div>
               <div>
                 <h3 className="text-xs font-black tracking-tight text-aast-gold uppercase">AAST Graphics AI Tutor</h3>
-                <p className="text-[9px] text-slate-300 font-medium">Assistant to Dr. Gouda Ismail</p>
+                <p className="text-[9px] text-slate-300 font-medium">Assistant to Dr. Ahmed Emran</p>
               </div>
             </div>
             

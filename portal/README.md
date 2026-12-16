@@ -2,7 +2,7 @@
 
 # 📐 AAST Computer Graphics Portal
 
-### Interactive Learning Portal for Dr. Gouda Ismail's Computer Graphics Course
+### Interactive Learning Portal for Dr. Ahmed Emran's Computer Graphics Course
 
 *Built for the Arab Academy for Science, Technology & Maritime Transport (AAST)*
 
@@ -22,7 +22,7 @@
 
 ## 📖 About
 
-The **AAST Computer Graphics Portal** is a full-featured, interactive web application designed to support students throughout Dr. Gouda Ismail's Computer Graphics course. It combines structured lecture content with hands-on algorithm visualizers, an adaptive practice zone, and a floating AI tutor — all in a single, unified interface.
+The **AAST Computer Graphics Portal** is a full-featured, interactive web application designed to support students throughout Dr. Ahmed Emran's Computer Graphics course. It combines structured lecture content with hands-on algorithm visualizers, an adaptive practice zone, and a floating AI tutor — all in a single, unified interface.
 
 The portal features a **password-protected Instructor Dashboard** that allows the course instructor to edit announcements, lecture content, and exercises directly from the UI in local development, with changes pushed to GitHub via a built-in Git sync workflow.
 
@@ -259,7 +259,7 @@ portal/
 
 **🏛️ Arab Academy for Science, Technology & Maritime Transport (AAST)**
 **College of Computing and Information Technology**
-**Dr. Gouda Ismail — Computer Graphics**
+**Dr. Ahmed Emran — Computer Graphics**
 
 </div>
 

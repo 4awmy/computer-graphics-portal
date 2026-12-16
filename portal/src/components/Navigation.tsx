@@ -36,7 +36,7 @@ export const Navigation: React.FC<NavigationProps> = ({
               AAST Computer Graphics
             </h1>
             <p className="text-[10px] font-medium text-slate-500">
-              Dr. Gouda Ismail • Portal
+              Dr. Ahmed Emran • Portal
             </p>
           </div>
         </div>

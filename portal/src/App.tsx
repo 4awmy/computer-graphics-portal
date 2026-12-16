@@ -115,7 +115,7 @@ function App() {
             College of Computing and Information Technology • Computer Graphics Portal
           </p>
           <p className="text-[10px] text-slate-400">
-            © {new Date().getFullYear()} Dr. Gouda Ismail. Designed for Student Learning & Visual Tracing.
+            © {new Date().getFullYear()} Dr. Ahmed Emran. Designed for Student Learning & Visual Tracing.
           </p>
         </div>
       </footer>

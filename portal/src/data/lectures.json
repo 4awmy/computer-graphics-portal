@@ -4,7 +4,7 @@
     "week": "Week 01",
     "title": "Introduction to Computer Graphics",
     "description": "Overview of computer graphics, applications, and basic video display devices including Cathode Ray Tubes (CRT), Raster-Scan, and Random-Scan displays.",
-    "pdfUrl": "Lectures/Week 01 - lec1_introduction.pdf",
+    "pdfUrl": "Lectures/Graphics_Week_01.pdf",
     "concepts": [
       "Computer Graphics definition",
       "Graphics Applications",
@@ -31,7 +31,7 @@
     "week": "Week 02",
     "title": "Graphics Software and Polygon Filling",
     "description": "Introduction to OpenGL primitives and filling algorithms like Scan-Line, Boundary-Fill, and Flood-Fill with 4/8-connected logic.",
-    "pdfUrl": "Lectures/Week 02 - lec2_graphics sw.pdf",
+    "pdfUrl": "Lectures/Graphics_Week_02.pdf",
     "concepts": [
       "Graphics Software standards (OpenGL, WebGL)",
       "OpenGL geometric primitives (GL_POINTS, GL_LINES, GL_POLYGON)",
@@ -67,7 +67,7 @@
     "week": "Week 03",
     "title": "Graphics Hardware",
     "description": "Deep dive into raster-scan system architecture, video controllers, display processors, and flat panel technology.",
-    "pdfUrl": "Lectures/Week 03 - lec3_graphics hw.pdf",
+    "pdfUrl": "Lectures/Graphics_Week_03.pdf",
     "concepts": [
       "Raster-Scan System Architecture",
       "Frame Buffer (color depth and resolution)",
@@ -95,7 +95,7 @@
     "week": "Week 04",
     "title": "Design of Line Algorithms",
     "description": "Analysis of line rendering algorithms, comparing the Direct Scan, Digital Differential Analyzer (DDA), and Bresenham's line algorithm.",
-    "pdfUrl": "Lectures/Week 04 - lec4_line.pdf",
+    "pdfUrl": "Lectures/Graphics_Week_04.pdf",
     "concepts": [
       "Direct Scan Conversion (y = mx + c)",
       "DDA Line Drawing Algorithm",
@@ -122,7 +122,7 @@
     "week": "Week 05",
     "title": "Design of Circle Algorithms",
     "description": "Derivation and execution of the Midpoint Circle Drawing algorithm using 8-way coordinate symmetry.",
-    "pdfUrl": "Lectures/Week 05 - lec5_circle.pdf",
+    "pdfUrl": "Lectures/Graphics_Week_05.pdf",
     "concepts": [
       "Polar coordinate circle mapping",
       "8-Way Symmetry of a circle",
@@ -149,7 +149,7 @@
     "week": "Week 06",
     "title": "Design of Ellipse Algorithms",
     "description": "Exploring Midpoint Ellipse Drawing algorithm, region boundaries, and 4-way symmetry mapping.",
-    "pdfUrl": "Lectures/Week 06 - lec6_ellipse.pdf",
+    "pdfUrl": "Lectures/Graphics_Week_06.pdf",
     "concepts": [
       "4-Way Symmetry of an Ellipse",
       "Midpoint Ellipse Algorithm",
@@ -176,7 +176,7 @@
     "week": "Week 08",
     "title": "Spline Curves",
     "description": "Understanding parametric curves, Bézier curves, B-Splines, and mathematical continuity (parametric and geometric).",
-    "pdfUrl": "Lectures/Week 08 - lec8_Spline.pdf",
+    "pdfUrl": "Lectures/Graphics_Week_08.pdf",
     "concepts": [
       "Interpolation vs. Approximation splines",
       "Parametric Continuity (C^0, C^1, C^2)",
@@ -208,7 +208,7 @@
     "week": "Week 09",
     "title": "Basic 2D Transformations",
     "description": "Introduction to spatial transformations: Translation, Scaling, Rotation, and the Homogeneous Coordinates system.",
-    "pdfUrl": "Lectures/Week 09 - lec9_Basic 2Dtransformation.pdf",
+    "pdfUrl": "Lectures/Graphics_Week_09.pdf",
     "concepts": [
       "2D Translation, Scaling, and Rotation",
       "Homogeneous Coordinates",
@@ -234,7 +234,7 @@
     "week": "Week 10",
     "title": "Composite 2D Transformations",
     "description": "Combining multiple 2D transformations: Rotation/Scaling about arbitrary points, Reflections, and Shear transformations.",
-    "pdfUrl": "Lectures/Week 10 - lec10_composite_2Dtransformation.pdf",
+    "pdfUrl": "Lectures/Week10_hand written.pdf",
     "concepts": [
       "Composite Transformations & Matrix Concatenation",
       "Rotation about an Arbitrary Pivot Point",
@@ -261,7 +261,7 @@
     "week": "Week 11",
     "title": "3D Transformations",
     "description": "Extending coordinates to 3D. Matrix representations for 3D Translation, Scaling, and Rotation around coordinate and arbitrary axes.",
-    "pdfUrl": "Lectures/Week 11 - lec11_3Dtransformation.pdf",
+    "pdfUrl": "Lectures/Graphics_Week_11_with handwritten.pdf",
     "concepts": [
       "3D Homogeneous coordinates [x, y, z, 1]",
       "3D Translation & Scaling",

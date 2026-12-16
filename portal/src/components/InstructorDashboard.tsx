@@ -575,7 +575,7 @@ export const InstructorDashboard: React.FC<InstructorDashboardProps> = ({
       week: `Week ${lectures.length + 1}`,
       title: 'New Lecture Topic',
       description: 'Overview of new topics covered in this week.',
-      pdfUrl: 'Lectures/Week 01 - lec1_introduction.pdf',
+      pdfUrl: 'Lectures/Graphics_Week_01.pdf',
       concepts: ['Concept 1', 'Concept 2'],
       keyDetails: [
         { title: 'Overview', content: 'Add detail page content here.' }
